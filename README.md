@@ -6,14 +6,6 @@ O sistema coleta dados brutos via API, estrutura as camadas de dados (*Medallion
  
 ---
  
-## Links de Acesso (Aplicações em Produção)
- 
-Os serviços estão ativos na AWS sob tráfego seguro com terminação SSL/TLS (HTTPS):
- 
-- **Dashboard Interativo (Streamlit):** [https://f1-race-intelligence.duckdns.org](https://f1-race-intelligence.duckdns.org)
-- **Documentação OpenAPI / Swagger (API Flask):** [https://f1-race-intelligence.duckdns.org/apidocs/](https://f1-race-intelligence.duckdns.org/apidocs/)
----
- 
 ## Arquitetura da Solução
  
 O ecossistema foi projetado de forma modular e desacoplada em uma esteira de dados em nuvem:
